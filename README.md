@@ -1,8 +1,7 @@
 # Proyecto de prueba
 
 ## Descripción
-Repositorio experimental para el desarrollo de soluciones
-con inteligencia artificial y Codex.
+Repositorio experimental para el desarrollo de soluciones con inteligencia artificial y Codex.
 
 ## Objetivos
 - Desarrollar aplicaciones.
